@@ -1,9 +1,51 @@
-# Стафф-хаус «Рунская» — РД (стадия Р)
+# Стафф-хаус «Рунская» — рабочая документация (стадия Р)
 
-Отдельный репозиторий с рабочей документацией стафф-хауса фермы «Рунская» (пос. Рунский, Пеновский МО, Тверская область).
+Комплект исходных данных для конструктора: архитектура, конструктив, инженерные системы, пожарная безопасность, сметы, график работ и чертежи.
 
-- Документы: [`staffhouse/`](staffhouse/README.md)
-- Генератор чертежей: `python3 scripts/staffhouse_drawings.py`
-- Пересчёт ведомости: `python3 scripts/staffhouse_calc.py`
+**Объект:** двухэтажный каркасный стафф-хаус 16,8 × 10,8 м (~341 м²) на участке 500 м², пос. Рунский, Пеновский МО, Тверская область. 14 мест (12 постоянных + 2 временных).
 
-Исходный проект: [fermaruna](https://github.com/bestdeejay-design/fermaruna).
+**Статус:** не рабочий проект и не заявка на строительство. Это комплект решений и расчётов для конструктора; открытые вопросы помечены в протоколе. Редакция 2.
+
+## Документы
+
+| Файл | Раздел | Содержание |
+|---|---|---|
+| [staffhouse/README.md](staffhouse/README.md) | — | Как читать пакет, сводка решений, перечень чертежей |
+| [00-obshchie-dannye.md](staffhouse/00-obshchie-dannye.md) | 0 | Общие данные: решения Р1–Р12, климат, участок, программа, состав здания |
+| [01-posadka-na-uchastke.md](staffhouse/01-posadka-na-uchastke.md) | 1 | Генплан, привязка МСК-69 ↔ WGS-84, отступы, подъезд ПЧ, инженерные вводы |
+| [02-arhitektura.md](staffhouse/02-arhitektura.md) | 2 | Планы этажей, разрезы, фасады, экспликация, отделка, объёмы АР |
+| [03-konstruktiv.md](staffhouse/03-konstruktiv.md) | 3 | Фундамент, каркас, перекрытие, стропильная система, лестницы, узлы |
+| [04-inzhenernye-sistemy.md](staffhouse/04-inzhenernye-sistemy.md) | 4 | Отопление, вентиляция, водоснабжение, канализация, электроснабжение |
+| [05-pozharnaya-bezopasnost.md](staffhouse/05-pozharnaya-bezopasnost.md) | 5 | Эвакуация, лестницы, огнестойкость, АУПС, ППВ, расстояния, вопросы |
+| [06-smeta.md](staffhouse/06-smeta.md) | 6 | Сметы по очередям О-0…О-3, сводка, цены 2026, объёмы |
+| [07-grafik-rabot.md](staffhouse/07-grafik-rabot.md) | 7 | Очереди работ, календарный план, рабочая сила, ТБ, контроль качества |
+| [08-protokol-resheniy.md](staffhouse/08-protokol-resheniy.md) | 8 | Протокол решений: решено / требует владельца / блокирующие вопросы |
+| [vedomost-pilomateriala.csv](staffhouse/vedomost-pilomateriala.csv) | 6 | Ведомость пиломатериала (CSV) |
+| [HANDOFF.md](HANDOFF.md) | — | Хендоверы и журнал правок |
+
+## Чертежи
+
+**[Открыть просмотр чертежей](viewer.html)** — список листов, описания, навигация и масштабирование.
+
+| Лист | Название | Масштаб | SVG |
+|---|---|---:|---|
+| АР-01 | Генплан участка | 1:200 | [открыть](viewer.html#01-genplan-uchastka) |
+| АР-02 | План 1-го этажа | 1:100 | [открыть](viewer.html#02-plan-1-etazha) |
+| АР-03 | План 2-го этажа | 1:100 | [открыть](viewer.html#03-plan-2-etazha) |
+| АР-04 | Поперечный разрез 1-1 | 1:50 | [открыть](viewer.html#04-razrez-1-1) |
+| АР-05 | Продольный разрез 2-2 | 1:50 | [открыть](viewer.html#05-razrez-2-2) |
+| АР-06 | План кровли | 1:100 | [открыть](viewer.html#06-plan-krovli) |
+| АР-07 | Фасад юго-западный | 1:50 | [открыть](viewer.html#07-fasad-yugo-zapadnyy) |
+| АР-08 | Фасад северо-восточный | 1:50 | [открыть](viewer.html#08-fasad-severo-vostochnyy) |
+| АР-09 | Торец юго-восточный | 1:50 | [открыть](viewer.html#09-fasad-torec-yugo-vostochnyy) |
+| АР-10 | Торец северо-западный | 1:50 | [открыть](viewer.html#10-fasad-torec-severo-zapadnyy) |
+| КЖ-07 | Узлы конструктивные | 1:10 / 1:5 | [открыть](viewer.html#07-uzly-konstruktivnye) |
+| ОВ-08 | Схема отопления | 1:100 | [открыть](viewer.html#08-shema-otopleniya) |
+| ВК-09 | Схема водоснабжения и канализации | 1:100 | [открыть](viewer.html#09-shema-vk) |
+| ЭОМ-10 | Схема электроснабжения | 1:100 | [открыть](viewer.html#10-shema-eom) |
+
+## Модель
+
+Чертежи генерируются из одной модели: `python3 scripts/staffhouse_drawings.py`. Пересчёт ведомости: `python3 scripts/staffhouse_calc.py`.
+
+Репозиторий: [bestdeejay-design/staffhouse-runa](https://github.com/bestdeejay-design/staffhouse-runa)
