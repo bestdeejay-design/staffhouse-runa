@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Просмотр чертежей — Стафф-хаус «Рунская»</title>
+  <style>
+    :root{--bg:#f4f2ee;--card:#fff;--line:#e2ddd6;--text:#1f2937;--muted:#5b6472;--accent:#2f6f5e;--link:#1f5f8f}
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+    .top{padding:14px 18px;border-bottom:1px solid var(--line);background:#fbfaf7;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .top a{color:var(--link);text-decoration:none} .top a:hover{text-decoration:underline}
+    .top h1{font-size:18px;margin:0;font-weight:700} .top .sub{color:var(--muted);font-size:13px}
+    .layout{display:grid;grid-template-columns:320px 1fr;min-height:calc(100vh - 62px)}
+    .side{border-right:1px solid var(--line);background:#fbfaf7;overflow:auto;padding:10px}
+    .item{display:block;width:100%;text-align:left;padding:10px 10px;border:1px solid transparent;border-radius:10px;background:transparent;cursor:pointer;margin-bottom:4px}
+    .item:hover{background:#f1eeea} .item.active{background:#eef6f3;border-color:#cfe3db}
+    .item .code{display:block;font-size:12px;color:var(--accent);font-weight:700}
+    .item .name{display:block;font-size:14px;margin-top:2px}
+    .item .scale{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+    .main{padding:16px;overflow:auto}
+    .toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+    button,.btn{appearance:none;border:1px solid var(--line);background:#fff;color:var(--text);padding:8px 12px;border-radius:9px;font-size:14px;cursor:pointer;text-decoration:none}
+    button:hover,.btn:hover{background:#f7f5f2}
+    .meta{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:12px}
+    .meta h2{margin:0 0 4px;font-size:22px} .meta .muted{color:var(--muted);font-size:14px}
+    .meta p{margin:10px 0 0}
+    .viewer{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:auto;min-height:60vh;position:relative}
+    .viewer-inner{transform-origin:0 0;padding:16px;min-width:100%}
+    .viewer img{display:block;max-width:none;height:auto;background:#fff}
+    .fit img{max-width:100%;height:auto}
+    @media (max-width:900px){.layout{grid-template-columns:1fr}.side{border-right:none;border-bottom:1px solid var(--line);max-height:260px}}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <a href="./">← К документам</a>
+    <div>
+      <h1>Просмотр чертежей</h1>
+      <div class="sub">Стафф-хаус «Рунская» · стадия Р · SVG из модели</div>
+    </div>
+  </div>
+  <div class="layout">
+    <aside class="side" id="list"></aside>
+    <main class="main">
+      <div class="toolbar">
+        <button id="prev">← Предыдущий</button>
+        <button id="next">Следующий →</button>
+        <button id="zin">+ Увеличить</button>
+        <button id="zout">− Уменьшить</button>
+        <button id="zfit">По ширине</button>
+        <button id="z100">100%</button>
+        <a class="btn" id="openRaw" href="#" target="_blank" rel="noopener">Открыть SVG</a>
+        <a class="btn" id="openGh" href="#" target="_blank" rel="noopener">На GitHub</a>
+      </div>
+      <div class="meta">
+        <h2 id="title"></h2>
+        <div class="muted" id="subtitle"></div>
+        <p id="desc"></p>
+      </div>
+      <div class="viewer fit" id="viewer">
+        <div class="viewer-inner" id="inner">
+          <img id="img" alt="Чертёж">
+        </div>
+      </div>
+    </main>
+  </div>
+<script>
+const SHEETS=[
+ {id:'01-genplan-uchastka',code:'АР-01',name:'Генплан участка',scale:'1:200',desc:'Границы участка (500 м²), координаты, отступы, привязка здания, подъезд пожарной техники, наружная лестница, инженерные элементы.'},
+ {id:'02-plan-1-etazha',code:'АР-02',name:'План 1-го этажа',scale:'1:100',desc:'Помещения, размеры, проёмы, лестница, эвакуационные выходы Э1/Э2. Экспликация — в разделе 02.'},
+ {id:'03-plan-2-etazha',code:'АР-03',name:'План 2-го этажа',scale:'1:100',desc:'Помещения, размеры, проёмы, связь с лестницей, выход на наружную лестницу. Экспликация — в разделе 02.'},
+ {id:'04-razrez-1-1',code:'АР-04',name:'Поперечный разрез 1-1',scale:'1:50',desc:'Конструкция по поперечному направлению, отметки этажей/кровли, высоты помещений, перекрытия.'},
+ {id:'05-razrez-2-2',code:'АР-05',name:'Продольный разрез 2-2',scale:'1:50',desc:'Продольный разрез: фронтоны, лестница, перекрытия, высотные отметки.'},
+ {id:'06-plan-krovli',code:'АР-06',name:'План кровли',scale:'1:100',desc:'Двускатная кровля, конёк, скаты, свесы, водоотвод, направление уклонов.'},
+ {id:'07-fasad-yugo-zapadnyy',code:'АР-07',name:'Фасад юго-западный (главный)',scale:'1:50',desc:'Главный фасад со входом, навес/крыльцо, окна и высотные отметки.'},
+ {id:'08-fasad-severo-vostochnyy',code:'АР-08',name:'Фасад северо-восточный (дворовый)',scale:'1:50',desc:'Дворовый фасад, проёмы, отметки.'},
+ {id:'09-fasad-torec-yugo-vostochnyy',code:'АР-09',name:'Торец юго-восточный',scale:'1:50',desc:'Торцевой фасад со стороны въезда.'},
+ {id:'10-fasad-torec-severo-zapadnyy',code:'АР-10',name:'Торец северо-западный',scale:'1:50',desc:'Торцевой фасад с наружной открытой лестницей для эвакуации со 2-го этажа.'},
+ {id:'07-uzly-konstruktivnye',code:'КЖ-07',name:'Узлы конструктивные',scale:'1:10 / 1:5',desc:'Узлы: пол, стена, конёк, лестница 3-го типа и сопряжения конструкций.'},
+ {id:'08-shema-otopleniya',code:'ОВ-08',name:'Схема отопления',scale:'1:100',desc:'Принципиальная схема отопления и вентиляции (по текущему варианту проекта).'},
+ {id:'09-shema-vk',code:'ВК-09',name:'Схема водоснабжения и канализации',scale:'1:100',desc:'Схема ВК: подводка, стояки, приборы, отведение.'},
+ {id:'10-shema-eom',code:'ЭОМ-10',name:'Схема электроснабжения',scale:'1:100',desc:'Принципиальная схема ЭОМ: ввод, щиты, группы, потребители.'}
+];
+const base='staffhouse/drawings/';
+let idx=0, zoom=1, fit=true;
+const list=document.getElementById('list');
+const img=document.getElementById('img');
+const inner=document.getElementById('inner');
+const viewer=document.getElementById('viewer');
+function sheetUrl(s){return base+s.id+'.svg'}
+function ghUrl(s){return 'https://github.com/bestdeejay-design/staffhouse-runa/blob/main/staffhouse/drawings/'+s.id+'.svg'}
+function renderList(){
+  list.innerHTML='';
+  SHEETS.forEach((s,i)=>{
+    const b=document.createElement('button');
+    b.className='item'+(i===idx?' active':'');
+    b.innerHTML=`<span class="code">${s.code}</span><span class="name">${s.name}</span><span class="scale">Масштаб ${s.scale}</span>`;
+    b.onclick=()=>select(i);
+    list.appendChild(b);
+  });
+}
+function applyZoom(){
+  viewer.classList.toggle('fit', fit);
+  inner.style.transform = fit ? '' : `scale(${zoom})`;
+  inner.style.width = fit ? '' : (100/zoom)+'%';
+}
+function select(i){
+  idx=(i+SHEETS.length)%SHEETS.length;
+  const s=SHEETS[idx];
+  img.src=sheetUrl(s);
+  img.alt=s.code+' '+s.name;
+  document.getElementById('title').textContent=s.code+' · '+s.name;
+  document.getElementById('subtitle').textContent='Масштаб '+s.scale+' · файл: '+s.id+'.svg';
+  document.getElementById('desc').textContent=s.desc;
+  document.getElementById('openRaw').href=sheetUrl(s);
+  document.getElementById('openGh').href=ghUrl(s);
+  history.replaceState(null,'','#'+s.id);
+  renderList();
+  if(!fit){/* keep zoom */} else {applyZoom();}
+}
+function byHash(){
+  const h=location.hash.replace('#','');
+  const i=SHEETS.findIndex(s=>s.id===h);
+  return i>=0?i:0;
+}
+document.getElementById('prev').onclick=()=>select(idx-1);
+document.getElementById('next').onclick=()=>select(idx+1);
+document.getElementById('zin').onclick=()=>{fit=false;zoom=Math.min(6,zoom*1.2);applyZoom();};
+document.getElementById('zout').onclick=()=>{fit=false;zoom=Math.max(0.2,zoom/1.2);applyZoom();};
+document.getElementById('zfit').onclick=()=>{fit=true;zoom=1;applyZoom();};
+document.getElementById('z100').onclick=()=>{fit=false;zoom=1;applyZoom();};
+window.addEventListener('hashchange',()=>select(byHash()));
+select(byHash());
+applyZoom();
+</script>
+</body>
+</html>
