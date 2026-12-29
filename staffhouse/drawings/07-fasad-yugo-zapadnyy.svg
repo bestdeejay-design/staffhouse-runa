@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Фасад юго-западный (главный)</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:50</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">АР-07</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="70.00" y="132.00" width="336.00" height="118.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.5"/>
+<rect x="60.00" y="132.00" width="356.00" height="4.71" fill="#efe7d6" stroke="#26312b" stroke-width="0.35"/>
+<text x="238.00" y="135.00" font-size="2.8" fill="#5d6b62" text-anchor="middle" font-weight="normal">скат кровли 25°, свес 0,5 м; конёк вдоль оси здания</text>
+<rect x="362.00" y="208.00" width="12.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="320.00" y="208.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="260.00" y="208.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="168.00" y="208.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="98.00" y="208.00" width="24.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="360.00" y="147.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="288.00" y="147.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="216.00" y="147.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="152.00" y="147.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="88.00" y="147.00" width="30.00" height="24.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.35"/>
+<rect x="378.00" y="208.00" width="18.00" height="42.00" fill="#ffffff" stroke="#3d6b45" stroke-width="0.5"/>
+<text x="387.00" y="247.00" font-size="2.6" fill="#3d6b45" text-anchor="middle" font-weight="normal">главный вход</text>
+<rect x="296.00" y="208.00" width="18.00" height="42.00" fill="#ffffff" stroke="#3d6b45" stroke-width="0.5"/>
+<rect x="284.00" y="198.00" width="118.00" height="2.40" fill="#8a9a8e" stroke="none" stroke-width="0.4"/>
+<path d="M400.00 198.00 L400.00 250.00 M284.00 198.00 L284.00 250.00" fill="none" stroke="#8a9a8e" stroke-width="0.4"/>
+<text x="342.00" y="255.00" font-size="2.7" fill="#5d6b62" text-anchor="middle" font-weight="normal">навес-крыльцо 6,0 × 1,8 м</text>
+<text x="70.00" y="259.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">Слева — северо-западный торец, справа — юго-восточный</text>
+<line x1="422.00" y1="250.00" x2="482.00" y2="250.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="490.00" y="251.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">±0,000</text>
+<line x1="422.00" y1="189.00" x2="482.00" y2="189.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="490.00" y="190.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">+3,050</text>
+<line x1="422.00" y1="132.00" x2="482.00" y2="132.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="490.00" y="133.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">+5,900</text>
+<line x1="70.00" y1="270.00" x2="406.00" y2="270.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="70.00" y1="268.80" x2="70.00" y2="271.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="406.00" y1="268.80" x2="406.00" y2="271.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="238.00" y="268.40" font-size="3.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">16800</text>
+<text x="70.00" y="277.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Фасад юго-западный (главный) · этажи 2,80 / 2,60 в чистоте</text>
+</svg>

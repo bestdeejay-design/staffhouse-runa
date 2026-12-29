@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Стафф-хаус «Рунская» · План 1-го этажа</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:100</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">АР-02</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="62.00" y="192.00" width="22.00" height="24.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<rect x="62.00" y="164.00" width="22.00" height="28.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<rect x="84.00" y="164.00" width="68.00" height="52.00" fill="#fbf3dd" stroke="#26312b" stroke-width="2.0"/>
+<rect x="152.00" y="164.00" width="40.00" height="52.00" fill="#fdf0e4" stroke="#26312b" stroke-width="2.0"/>
+<rect x="192.00" y="178.00" width="34.00" height="38.00" fill="#eef3ec" stroke="#26312b" stroke-width="2.0"/>
+<rect x="192.00" y="164.00" width="34.00" height="14.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<rect x="62.00" y="144.00" width="164.00" height="20.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<rect x="62.00" y="112.00" width="24.00" height="32.00" fill="#f1ede1" stroke="#26312b" stroke-width="2.0"/>
+<rect x="86.00" y="112.00" width="18.00" height="32.00" fill="#dcebf5" stroke="#26312b" stroke-width="2.0"/>
+<rect x="104.00" y="112.00" width="28.00" height="32.00" fill="#f1ede1" stroke="#26312b" stroke-width="2.0"/>
+<rect x="132.00" y="112.00" width="20.00" height="32.00" fill="#f1ede1" stroke="#26312b" stroke-width="2.0"/>
+<rect x="152.00" y="112.00" width="36.00" height="32.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<rect x="188.00" y="112.00" width="26.00" height="32.00" fill="#f3ecf2" stroke="#26312b" stroke-width="2.0"/>
+<rect x="214.00" y="112.00" width="12.00" height="32.00" fill="#f7f6f0" stroke="#26312b" stroke-width="2.0"/>
+<line x1="152.00" y1="144.00" x2="188.00" y2="144.00" stroke="#f7f6f0" stroke-width="2.0" stroke-linecap="butt"/>
+<rect x="65.00" y="215.90" width="9.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="65.00" y1="216.00" x2="65.00" y2="208.35" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M65.00 208.35 A7.65 7.65 0 0 1 72.65 216.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<path d="M65.00 215.40 L74.00 215.40 L74.00 216.60 L65.00 216.60 Z" fill="#ffffff" stroke="#3d6b45" stroke-width="0.5"/>
+<rect x="69.00" y="191.90" width="7.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="69.00" y1="192.00" x2="69.00" y2="186.05" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M69.00 186.05 A5.95 5.95 0 0 1 74.95 192.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="83.90" y="172.00" width="0.20" height="16.00" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="84.00" y1="172.00" x2="97.60" y2="172.00" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M97.60 172.00 A13.60 13.60 0 0 1 84.00 185.60" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="70.00" y="163.90" width="9.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="70.00" y1="164.00" x2="70.00" y2="156.35" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M70.00 156.35 A7.65 7.65 0 0 1 77.65 164.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="110.00" y="163.90" width="24.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="110.00" y1="164.00" x2="110.00" y2="143.60" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M110.00 143.60 A20.40 20.40 0 0 1 130.40 164.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="106.00" y="215.90" width="9.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="106.00" y1="216.00" x2="106.00" y2="208.35" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M106.00 208.35 A7.65 7.65 0 0 1 113.65 216.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="166.00" y="163.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="166.00" y1="164.00" x2="166.00" y2="157.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M166.00 157.20 A6.80 6.80 0 0 1 172.80 164.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="210.00" y="177.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="210.00" y1="178.00" x2="210.00" y2="171.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M210.00 171.20 A6.80 6.80 0 0 1 216.80 178.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="204.00" y="163.90" width="22.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="204.00" y1="164.00" x2="204.00" y2="145.30" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M204.00 145.30 A18.70 18.70 0 0 1 222.70 164.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="70.00" y="143.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="70.00" y1="144.00" x2="70.00" y2="137.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M70.00 137.20 A6.80 6.80 0 0 1 76.80 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="90.00" y="143.90" width="7.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="90.00" y1="144.00" x2="90.00" y2="138.05" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M90.00 138.05 A5.95 5.95 0 0 1 95.95 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="112.00" y="143.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="112.00" y1="144.00" x2="112.00" y2="137.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M112.00 137.20 A6.80 6.80 0 0 1 118.80 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="136.00" y="143.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="136.00" y1="144.00" x2="136.00" y2="137.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M136.00 137.20 A6.80 6.80 0 0 1 142.80 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="190.00" y="143.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="190.00" y1="144.00" x2="190.00" y2="137.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M190.00 137.20 A6.80 6.80 0 0 1 196.80 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="215.00" y="143.90" width="8.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="215.00" y1="144.00" x2="215.00" y2="137.20" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M215.00 137.20 A6.80 6.80 0 0 1 221.80 144.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="213.90" y="126.00" width="0.20" height="8.00" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="214.00" y1="126.00" x2="220.80" y2="126.00" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M220.80 126.00 A6.80 6.80 0 0 1 214.00 132.80" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<rect x="215.00" y="111.90" width="9.00" height="0.20" fill="#ffffff" stroke="none" stroke-width="0.4"/>
+<line x1="215.00" y1="112.00" x2="215.00" y2="104.35" stroke="#5d6b62" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M215.00 104.35 A7.65 7.65 0 0 1 222.65 112.00" fill="none" stroke="#8a9a8e" stroke-width="0.25"/>
+<path d="M215.00 111.40 L224.00 111.40 L224.00 112.60 L215.00 112.60 Z" fill="#ffffff" stroke="#3d6b45" stroke-width="0.5"/>
+<rect x="76.00" y="215.90" width="6.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="88.00" y="215.90" width="15.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="118.00" y="215.90" width="15.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="164.00" y="215.90" width="15.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="202.00" y="215.90" width="12.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="68.00" y="111.90" width="8.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="92.00" y="111.90" width="8.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="112.00" y="111.90" width="12.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="134.00" y="111.90" width="6.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="203.00" y="111.90" width="10.00" height="0.20" fill="#cfe3ee" stroke="#26312b" stroke-width="0.3"/>
+<rect x="152.50" y="112.00" width="35.00" height="12.00" fill="#ffffff" stroke="#8a9a8e" stroke-width="0.25"/>
+<line x1="154.83" y1="112.00" x2="154.83" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="157.17" y1="112.00" x2="157.17" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="159.50" y1="112.00" x2="159.50" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="161.83" y1="112.00" x2="161.83" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="164.17" y1="112.00" x2="164.17" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="166.50" y1="112.00" x2="166.50" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="168.83" y1="112.00" x2="168.83" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="171.17" y1="112.00" x2="171.17" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="173.50" y1="112.00" x2="173.50" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="175.83" y1="112.00" x2="175.83" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="178.17" y1="112.00" x2="178.17" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="180.50" y1="112.00" x2="180.50" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="182.83" y1="112.00" x2="182.83" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<line x1="185.17" y1="112.00" x2="185.17" y2="124.00" stroke="#8a9a8e" stroke-width="0.18" stroke-linecap="butt"/>
+<text x="170.00" y="119.20" font-size="3.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">Л</text>
+<path d="M186.60 118.00 L187.40 118.00 M187.00 117.55 L187.40 118.00 L187.00 118.45" fill="none" stroke="#3d6b45" stroke-width="0.4"/>
+<text x="73.00" y="205.20" font-size="2.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.01</text>
+<text x="73.00" y="179.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.02</text>
+<text x="118.00" y="191.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.03</text>
+<text x="118.00" y="194.40" font-size="2.448" fill="#5d6b62" text-anchor="middle" font-weight="normal">35.4 м²</text>
+<text x="172.00" y="191.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.04</text>
+<text x="172.00" y="194.40" font-size="2.448" fill="#5d6b62" text-anchor="middle" font-weight="normal">20.8 м²</text>
+<text x="209.00" y="198.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.05</text>
+<text x="209.00" y="201.40" font-size="2.448" fill="#5d6b62" text-anchor="middle" font-weight="normal">12.9 м²</text>
+<text x="209.00" y="172.20" font-size="2.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.06</text>
+<text x="144.00" y="155.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.07</text>
+<text x="144.00" y="158.40" font-size="2.448" fill="#5d6b62" text-anchor="middle" font-weight="normal">32.8 м²</text>
+<text x="74.00" y="129.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.08</text>
+<text x="95.00" y="129.20" font-size="2.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.09</text>
+<text x="118.00" y="129.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.10</text>
+<text x="142.00" y="129.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.11</text>
+<text x="170.00" y="129.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.12</text>
+<text x="170.00" y="132.40" font-size="2.448" fill="#5d6b62" text-anchor="middle" font-weight="normal">11.5 м²</text>
+<text x="201.00" y="129.20" font-size="3.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.13</text>
+<text x="220.00" y="129.20" font-size="2.4" fill="#26312b" text-anchor="middle" font-weight="bold">1.14</text>
+<text x="70.00" y="213.40" font-size="3.0" fill="#3d6b45" text-anchor="middle" font-weight="bold">Э1</text>
+<text x="214.50" y="115.20" font-size="3.0" fill="#3d6b45" text-anchor="middle" font-weight="bold">Э2</text>
+<line x1="60.00" y1="232.00" x2="228.00" y2="232.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="60.00" y1="230.80" x2="60.00" y2="233.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="228.00" y1="230.80" x2="228.00" y2="233.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="144.00" y="230.40" font-size="3.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">16 800</text>
+<line x1="60.00" y1="227.00" x2="152.00" y2="227.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="60.00" y1="225.80" x2="60.00" y2="228.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="152.00" y1="225.80" x2="152.00" y2="228.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="106.00" y="225.40" font-size="2.8" fill="#5d6b62" text-anchor="middle" font-weight="normal">9 200</text>
+<line x1="152.00" y1="227.00" x2="228.00" y2="227.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="152.00" y1="225.80" x2="152.00" y2="228.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="228.00" y1="225.80" x2="228.00" y2="228.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="190.00" y="225.40" font-size="2.8" fill="#5d6b62" text-anchor="middle" font-weight="normal">7 600</text>
+<line x1="51.00" y1="218.00" x2="51.00" y2="164.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.80" y1="218.00" x2="52.20" y2="218.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.80" y1="164.00" x2="52.20" y2="164.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="49.40" y="191.00" font-size="3.2" fill="#5d6b62" text-anchor="middle" transform="rotate(-90 49.40 191.00)">5 400</text>
+<line x1="51.00" y1="164.00" x2="51.00" y2="110.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.80" y1="164.00" x2="52.20" y2="164.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="49.80" y1="110.00" x2="52.20" y2="110.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="49.40" y="137.00" font-size="3.2" fill="#5d6b62" text-anchor="middle" transform="rotate(-90 49.40 137.00)">5 400</text>
+<text x="229.00" y="116.00" font-size="3.0" fill="#5d6b62" text-anchor="start" font-weight="normal">±0,00 — пол 1-го этажа</text>
+<text x="229.00" y="120.50" font-size="3.0" fill="#5d6b62" text-anchor="start" font-weight="normal">+3,05 — пол 2-го этажа</text>
+<rect x="60.00" y="236.00" width="60.00" height="18.00" fill="none" stroke="#8a9a8e" stroke-width="0.35" stroke-dasharray="4 3"/>
+<text x="90.00" y="256.40" font-size="2.6" fill="#5d6b62" text-anchor="middle" font-weight="normal">навес-крыльцо 6,0×1,8</text>
+<path d="M253.67 92.75 L265.38 101.50 L258.62 106.50 Z" fill="#26312b"/>
+<text x="252.36" y="90.98" font-size="7.700000000000001" fill="#26312b" text-anchor="middle" font-weight="bold">С</text>
+<text x="60.00" y="84.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Внизу — юго-западный (главный) фасад, вверху — северо-восточный; слева — юго-восточный торец, справа — северо-западный</text>
+<text x="60.00" y="300.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Условные обозначения: окно · дверь · широкий проём · наружная дверь · Л — лестница 3-го типа (НГ) · Э1, Э2 — эвакуационные выходы</text>
+</svg>

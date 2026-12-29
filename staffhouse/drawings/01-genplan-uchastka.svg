@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Генплан участка (посадка)</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:200 · МСК-69 зона 1</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">АР-01</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<path d="M120.00 159.00 L242.00 159.00 L242.00 60.00 L120.00 60.00 Z" fill="none" stroke="#26312b" stroke-width="0.6"/>
+<rect x="120.00" y="52.00" width="122.00" height="9.00" fill="none" stroke="#3d6b45" stroke-width="0.35" stroke-dasharray="6 4"/>
+<text x="122.00" y="47.00" font-size="2.4" fill="#3d6b45" text-anchor="start" font-weight="normal">зона с особыми условиями — вдоль дороги (по КПТ)</text>
+<rect x="135.00" y="85.00" width="84.00" height="54.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.6"/>
+<rect x="135.00" y="148.00" width="30.00" height="9.00" fill="none" stroke="#8a9a8e" stroke-width="0.35" stroke-dasharray="3 2"/>
+<rect x="135.00" y="85.00" width="84.00" height="54.00" fill="none" stroke="#c07f2a" stroke-width="0.3" stroke-dasharray="3 2"/>
+<rect x="135.00" y="60.00" width="84.00" height="25.00" fill="none" stroke="#8a9a8e" stroke-width="0.35" stroke-dasharray="5 3"/>
+<text x="136.00" y="67.00" font-size="2.6" fill="#5d6b62" text-anchor="middle" font-weight="normal">подъезд пожарных автомобилей — с улицы, 5,0 м (СП 4.13130.2013, п. 8.1.6)</text>
+<rect x="219.00" y="93.75" width="5.00" height="16.00" fill="none" stroke="#3d6b45" stroke-width="0.35" stroke-dasharray="3 2"/>
+<path d="M221.50 93.75 L221.50 109.75" fill="none" stroke="#3d6b45" stroke-width="0.7"/>
+<path d="M219.75 112.00 L221.50 109.75 L223.25 112.00" fill="none" stroke="#3d6b45" stroke-width="0.7"/>
+<text x="226.00" y="101.50" font-size="2.3" fill="#3d6b45" text-anchor="start" font-weight="normal"><tspan x="226.00" dy="0.00">наружная лестница</tspan><tspan x="226.00" dy="2.88">2-го этажа (спуск)</tspan></text>
+<path d="M214.75 86.00 L214.75 62.50" fill="none" stroke="#3d6b45" stroke-width="0.8"/>
+<path d="M213.00 65.50 L212.25 62.50 L214.00 65.50" fill="none" stroke="#3d6b45" stroke-width="0.8"/>
+<circle cx="230.00" cy="71.00" r="1.10" fill="#dcebf5" stroke="#26312b" stroke-width="0.35"/>
+<text x="230.00" y="68.80" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">септик 2 камеры</text>
+<text x="223.00" y="77.40" font-size="2.3" fill="#5d6b62" text-anchor="start" font-weight="normal">водозабор — с усадьбы / из сети</text>
+<rect x="222.00" y="129.00" width="10.00" height="10.00" fill="none" stroke="#26312b" stroke-width="0.35"/>
+<text x="233.00" y="127.40" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">электрощит ВРУ</text>
+<path d="M120.00 129.00 L105.00 129.00" fill="none" stroke="#3d6b45" stroke-width="0.8"/>
+<text x="107.00" y="127.50" font-size="2.6" fill="#3d6b45" text-anchor="end" font-weight="normal">въезд с дороги (юго-восток)</text>
+<circle cx="120.00" cy="159.00" r="1.10" fill="#c07f2a" stroke="#26312b" stroke-width="0.3"/>
+<text x="122.00" y="157.00" font-size="3.0" fill="#c07f2a" text-anchor="start" font-weight="bold">1</text>
+<text x="122.00" y="161.40" font-size="2.3" fill="#5d6b62" text-anchor="start" font-weight="normal">X=321647.80 Y=1239346.76</text>
+<circle cx="242.00" cy="159.00" r="1.10" fill="#c07f2a" stroke="#26312b" stroke-width="0.3"/>
+<text x="244.00" y="157.00" font-size="3.0" fill="#c07f2a" text-anchor="start" font-weight="bold">2</text>
+<text x="244.00" y="161.40" font-size="2.3" fill="#5d6b62" text-anchor="start" font-weight="normal">X=321663.72 Y=1239328.17</text>
+<circle cx="242.00" cy="60.00" r="1.10" fill="#c07f2a" stroke="#26312b" stroke-width="0.3"/>
+<text x="244.00" y="58.00" font-size="3.0" fill="#c07f2a" text-anchor="start" font-weight="bold">3</text>
+<text x="244.00" y="62.40" font-size="2.3" fill="#5d6b62" text-anchor="start" font-weight="normal">X=321680.15 Y=1239339.37</text>
+<circle cx="120.00" cy="60.00" r="1.10" fill="#c07f2a" stroke="#26312b" stroke-width="0.3"/>
+<text x="122.00" y="58.00" font-size="3.0" fill="#c07f2a" text-anchor="start" font-weight="bold">4</text>
+<text x="122.00" y="62.40" font-size="2.3" fill="#5d6b62" text-anchor="start" font-weight="normal">X=321664.29 Y=1239358.95</text>
+<path d="M241.33 128.78 L234.67 144.10 L227.33 137.90 Z" fill="#26312b"/>
+<text x="242.75" y="127.10" font-size="8.8" fill="#26312b" text-anchor="middle" font-weight="bold">С</text>
+<line x1="120.00" y1="166.00" x2="242.00" y2="166.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="120.00" y1="164.80" x2="120.00" y2="167.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="242.00" y1="164.80" x2="242.00" y2="167.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="181.00" y="164.40" font-size="3.0" fill="#5d6b62" text-anchor="middle" font-weight="normal">24 400</text>
+<line x1="113.00" y1="159.00" x2="113.00" y2="60.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="111.80" y1="159.00" x2="114.20" y2="159.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="111.80" y1="60.00" x2="114.20" y2="60.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="111.40" y="109.50" font-size="3.0" fill="#5d6b62" text-anchor="middle" transform="rotate(-90 111.40 109.50)">19 800</text>
+<text x="120.00" y="177.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Главный фасад — юго-запад (к усадьбе и Лесной улице); окна спален и апартаментов — на юг и восток</text>
+<text x="120.00" y="190.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Участок 500 м² · пятно здания 181,4 м² (36,3 %) · отступы: юг 4,0 · север 5,0 · запад 3,0 · восток 4,6 м · КПТ: ЖЗ-1, между двумя дорогами</text>
+<text x="120.00" y="203.00" font-size="2.6" fill="#a9803f" text-anchor="start" font-weight="normal">Скважина на ЗУ не размещается: расстояние до септика &lt; 20 м (СанПиН 2.1.3680-21). Водозабор — с усадьбы или из сети посёлка</text>
+</svg>

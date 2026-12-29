@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Фасад торцевой северо-западный</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:50</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">АР-10</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="140.00" y="132.00" width="216.00" height="118.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.5"/>
+<path d="M140.00 132.00 L248.00 83.00 L356.00 132.00" fill="none" stroke="#f5efe2" stroke-width="0.5"/>
+<path d="M140.00 132.00 L248.00 83.00 L356.00 132.00" fill="none" stroke="#4a4238" stroke-width="1.8"/>
+<text x="248.00" y="79.80" font-size="2.8" fill="#5d6b62" text-anchor="middle" font-weight="normal">конёк +8,35 (вдоль оси здания)</text>
+<text x="248.00" y="135.00" font-size="2.8" fill="#5d6b62" text-anchor="middle" font-weight="normal">фронтон: стена по скату кровли</text>
+<path d="M175.00 189.00 L239.00 250.00" fill="none" stroke="#26312b" stroke-width="0.9"/>
+<line x1="182.11" y1="195.78" x2="182.11" y2="200.78" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="189.22" y1="202.56" x2="189.22" y2="207.56" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="196.33" y1="209.33" x2="196.33" y2="214.33" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="203.44" y1="216.11" x2="203.44" y2="221.11" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="210.56" y1="222.89" x2="210.56" y2="227.89" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="217.67" y1="229.67" x2="217.67" y2="234.67" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="224.78" y1="236.44" x2="224.78" y2="241.44" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="231.89" y1="243.22" x2="231.89" y2="248.22" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<path d="M175.00 169.00 L239.00 230.00" fill="none" stroke="#8a9a8e" stroke-width="0.4"/>
+<text x="178.00" y="206.00" font-size="2.5" fill="#5d6b62" text-anchor="start" font-weight="normal">наружная лестница 2-го этажа (НГ, решётчатые ступени)</text>
+<rect x="166.00" y="147.00" width="18.00" height="42.00" fill="#ffffff" stroke="#3d6b45" stroke-width="0.5"/>
+<text x="177.50" y="185.80" font-size="2.6" fill="#3d6b45" text-anchor="start" font-weight="normal">Эвак. выход 2-го этажа</text>
+<text x="248.00" y="259.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">Слева — северный торец, справа — южный</text>
+<line x1="372.00" y1="250.00" x2="432.00" y2="250.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="440.00" y="251.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">±0,000</text>
+<line x1="372.00" y1="189.00" x2="432.00" y2="189.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="440.00" y="190.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">+3,050</text>
+<line x1="372.00" y1="132.00" x2="432.00" y2="132.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="440.00" y="133.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">+5,900</text>
+<line x1="140.00" y1="270.00" x2="356.00" y2="270.00" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="140.00" y1="268.80" x2="140.00" y2="271.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<line x1="356.00" y1="268.80" x2="356.00" y2="271.20" stroke="#8a9a8e" stroke-width="0.25" stroke-linecap="butt"/>
+<text x="248.00" y="268.40" font-size="3.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">10800</text>
+<text x="140.00" y="277.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Фасад торцевой северо-западный · этажи 2,80 / 2,60 в чистоте</text>
+</svg>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Схема отопления и вентиляции</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:100</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">ОВ-01</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="60.00" y="60.00" width="168.00" height="108.00" fill="#ffffff" stroke="#26312b" stroke-width="0.6"/>
+<rect x="84.00" y="62.00" width="68.00" height="52.00" fill="none" stroke="#c07f2a" stroke-width="0.3" stroke-dasharray="3 2"/>
+<text x="118.00" y="106.00" font-size="2.6" fill="#c07f2a" text-anchor="middle" font-weight="normal">тёплый пол: кухня-гостиная</text>
+<rect x="70.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="70.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="94.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="94.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="120.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="120.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="140.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="140.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="166.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="166.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="184.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="184.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="210.00" y="62.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="210.00" y="164.00" width="9.00" height="1.20" fill="#c07f2a" stroke="#26312b" stroke-width="0.25"/>
+<rect x="62.00" y="134.00" width="24.00" height="32.00" fill="#fdf0e4" stroke="#26312b" stroke-width="0.5"/>
+<rect x="65.00" y="137.00" width="18.00" height="11.00" fill="#ffffff" stroke="#26312b" stroke-width="0.4"/>
+<text x="74.00" y="144.00" font-size="2.3" fill="#26312b" text-anchor="middle" font-weight="normal">электрокотел 15–18 кВт</text>
+<rect x="65.00" y="151.00" width="18.00" height="8.00" fill="#dcebf5" stroke="#26312b" stroke-width="0.4"/>
+<text x="74.00" y="157.00" font-size="2.3" fill="#5d6b62" text-anchor="middle" font-weight="normal">бойлер ГВС 200 л</text>
+<text x="74.00" y="169.00" font-size="2.3" fill="#5d6b62" text-anchor="middle" font-weight="normal">1.08 тепловое хозяйство</text>
+<path d="M74.0 134.0 L74.0 64.0" fill="none" stroke="#c07f2a" stroke-width="0.6"/>
+<text x="88.00" y="94.00" font-size="2.4" fill="#c07f2a" text-anchor="start" font-weight="normal">контур отопления 1-го этажа</text>
+<circle cx="90.00" cy="158.00" r="3.50" fill="#dcebf5" stroke="#26312b" stroke-width="0.3"/>
+<circle cx="144.00" cy="158.00" r="3.50" fill="#dcebf5" stroke="#26312b" stroke-width="0.3"/>
+<circle cx="216.00" cy="158.00" r="3.50" fill="#dcebf5" stroke="#26312b" stroke-width="0.3"/>
+<text x="150.00" y="166.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">вытяжка: с/у, постирочная, кухня</text>
+<text x="60.00" y="178.00" font-size="2.7" fill="#5d6b62" text-anchor="start" font-weight="normal">Отопление: электрокотел 15–18 кВт (теплопотери ≈12 кВт) + бойлер ГВС 200 л — без дымохода и запаса топлива</text>
+<text x="60.00" y="182.00" font-size="2.7" fill="#5d6b62" text-anchor="start" font-weight="normal">Контуры: тёплые полы (кухня-гостиная, санузлы) и радиаторы под окнами; отдельный контур 2-го этажа</text>
+<text x="60.00" y="186.00" font-size="2.7" fill="#5d6b62" text-anchor="start" font-weight="normal">Вентиляция: естественная приточная через окна, вытяжная в точках 1-го этажа (обратный клапан)</text>
+</svg>

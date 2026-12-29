@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Схема электроснабжения (однолинейная)</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Схема</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">ЭОМ-01</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="40.00" y="40.00" width="90.00" height="40.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.6"/>
+<text x="85.00" y="58.00" font-size="3.2" fill="#26312b" text-anchor="middle" font-weight="normal">сеть 0,4 кВ</text>
+<text x="85.00" y="64.00" font-size="2.6" fill="#5d6b62" text-anchor="middle" font-weight="normal">щит ВРУ 25 кВт</text>
+<path d="M130 60 L190 60" fill="none" stroke="#26312b" stroke-width="0.7"/>
+<rect x="190.00" y="130.00" width="110.00" height="44.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="245.00" y="146.00" font-size="3.2" fill="#26312b" text-anchor="middle" font-weight="normal">ЩЭ-1</text>
+<text x="245.00" y="154.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">тепловое хозяйство, склад, 1-й этаж</text>
+<path d="M190 60 L180 60 L180 152 L190 152" fill="none" stroke="#26312b" stroke-width="0.5"/>
+<rect x="308.00" y="144.00" width="14.00" height="16.00" fill="#ffffff" stroke="#26312b" stroke-width="0.4"/>
+<text x="315.00" y="164.00" font-size="2.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">УЗО 30 мА</text>
+<rect x="190.00" y="190.00" width="110.00" height="44.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="245.00" y="206.00" font-size="3.2" fill="#26312b" text-anchor="middle" font-weight="normal">ЩЭ-2</text>
+<text x="245.00" y="214.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">холл, кухня, с/у</text>
+<path d="M190 60 L180 60 L180 212 L190 212" fill="none" stroke="#26312b" stroke-width="0.5"/>
+<rect x="308.00" y="204.00" width="14.00" height="16.00" fill="#ffffff" stroke="#26312b" stroke-width="0.4"/>
+<text x="315.00" y="224.00" font-size="2.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">УЗО 30 мА</text>
+<rect x="190.00" y="250.00" width="110.00" height="44.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="245.00" y="266.00" font-size="3.2" fill="#26312b" text-anchor="middle" font-weight="normal">ЩЭ-3</text>
+<text x="245.00" y="274.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">2-й этаж, спальни, апартаменты</text>
+<path d="M190 60 L180 60 L180 272 L190 272" fill="none" stroke="#26312b" stroke-width="0.5"/>
+<rect x="308.00" y="264.00" width="14.00" height="16.00" fill="#ffffff" stroke="#26312b" stroke-width="0.4"/>
+<text x="315.00" y="284.00" font-size="2.2" fill="#5d6b62" text-anchor="middle" font-weight="normal">УЗО 30 мА</text>
+<text x="40.00" y="340.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Освещение 30 светильников · 40 розеток · УЗО 30 мА на влажные зоны · заземление и молниезащита (категория III — уточнить)</text>
+<text x="40.00" y="346.00" font-size="2.8" fill="#5d6b62" text-anchor="start" font-weight="normal">Электрокотел 15–18 кВт — отдельная линия от ВРУ; установленная мощность ≈23 кВт, ввод 25 кВт (увеличение — согласование с сетью)</text>
+</svg>

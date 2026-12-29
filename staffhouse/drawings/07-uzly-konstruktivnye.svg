@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Узлы конструктивные</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:10 / 1:5</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">КЖ-07</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="20.00" y="30.00" width="240.00" height="120.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="24.00" y="37.00" font-size="3.4" fill="#26312b" text-anchor="start" font-weight="bold">Узел 1. Пол первого этажа по лагам</text>
+<rect x="30.00" y="114.00" width="60.00" height="6.00" fill="#d8d4c4" stroke="#26312b" stroke-width="0.4"/>
+<text x="98.00" y="118.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">доска 40 мм</text>
+<rect x="30.00" y="108.00" width="60.00" height="6.00" fill="#f0d0a0" stroke="#26312b" stroke-width="0.4"/>
+<text x="98.00" y="112.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">минвата 200 мм</text>
+<rect x="30.00" y="100.00" width="60.00" height="3.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.4"/>
+<text x="98.00" y="102.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">OSB 18 мм (снизу)</text>
+<rect x="30.00" y="88.00" width="60.00" height="12.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.4"/>
+<text x="98.00" y="94.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">лага 200×200, шаг 600 мм</text>
+<rect x="30.00" y="80.00" width="60.00" height="8.00" fill="#e6e1d4" stroke="#26312b" stroke-width="0.4"/>
+<text x="98.00" y="84.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">песчаная подсыпка 100 мм по геотекстилю</text>
+<text x="30.00" y="70.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">СНиП/СП не требуют; назначение — теплотехнический и влажностный режим пола над неотапливаемым подпольем</text>
+<rect x="300.00" y="30.00" width="240.00" height="120.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="304.00" y="37.00" font-size="3.4" fill="#26312b" text-anchor="start" font-weight="bold">Узел 2. Наружная стена (снаружи внутрь)</text>
+<rect x="310.00" y="60.00" width="14.00" height="60.00" fill="#a9803f" stroke="#26312b" stroke-width="0.4"/>
+<text x="330.00" y="64.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">планкен 20 мм + вентзазор 25 мм</text>
+<rect x="328.00" y="60.00" width="3.00" height="60.00" fill="#ffffff" stroke="#8a9a8e" stroke-width="0.3"/>
+<rect x="331.00" y="60.00" width="20.00" height="60.00" fill="#f0d0a0" stroke="#26312b" stroke-width="0.4"/>
+<text x="358.00" y="64.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">минвата 200 мм</text>
+<rect x="351.00" y="60.00" width="3.00" height="60.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.4"/>
+<text x="358.00" y="70.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">OSB 12 мм (наружу)</text>
+<rect x="354.00" y="60.00" width="3.00" height="60.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.4"/>
+<text x="358.00" y="76.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">стойка 150×150, шаг 600 мм</text>
+<rect x="357.00" y="60.00" width="3.00" height="60.00" fill="#cfe3ee" stroke="#26312b" stroke-width="0.4"/>
+<text x="368.00" y="82.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">OSB 12 мм (внутрь)</text>
+<rect x="20.00" y="180.00" width="240.00" height="120.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="24.00" y="187.00" font-size="3.4" fill="#26312b" text-anchor="start" font-weight="bold">Узел 3. Стропильный узел (конёк)</text>
+<path d="M30 280 L90 240 L150 280" fill="none" stroke="#26312b" stroke-width="0.8"/>
+<rect x="84.00" y="238.00" width="12.00" height="14.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.4"/>
+<text x="158.00" y="242.00" font-size="2.6" fill="#5d6b62" text-anchor="start" font-weight="normal">конёк: прогон 150×150 на стене «хребта»</text>
+<rect x="40.00" y="272.00" width="56.00" height="8.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.4"/>
+<text x="40.00" y="286.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">стропило 150×250, шаг 800; мауэрлат 150×150 на гидроизоляции</text>
+<rect x="300.00" y="180.00" width="240.00" height="120.00" fill="#ffffff" stroke="#26312b" stroke-width="0.5"/>
+<text x="304.00" y="187.00" font-size="3.4" fill="#26312b" text-anchor="start" font-weight="bold">Узел 4. Лестница 3-го типа (НГ, сталь)</text>
+<rect x="310.00" y="184.00" width="10.00" height="96.00" fill="#f5efe2" stroke="#26312b" stroke-width="0.4"/>
+<text x="324.00" y="188.00" font-size="2.5" fill="#5d6b62" text-anchor="start" font-weight="normal">глухая стена узла: негорючая обшивка</text>
+<line x1="328.00" y1="272.00" x2="334.60" y2="272.00" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="334.60" y1="266.60" x2="341.20" y2="266.60" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="341.20" y1="261.20" x2="347.80" y2="261.20" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="347.80" y1="255.80" x2="354.40" y2="255.80" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="354.40" y1="250.40" x2="361.00" y2="250.40" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="361.00" y1="245.00" x2="367.60" y2="245.00" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="367.60" y1="239.60" x2="374.20" y2="239.60" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="374.20" y1="234.20" x2="380.80" y2="234.20" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="380.80" y1="228.80" x2="387.40" y2="228.80" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="387.40" y1="223.40" x2="394.00" y2="223.40" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="394.00" y1="218.00" x2="400.60" y2="218.00" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="400.60" y1="212.60" x2="407.20" y2="212.60" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="407.20" y1="207.20" x2="413.80" y2="207.20" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<line x1="413.80" y1="201.80" x2="420.40" y2="201.80" stroke="#26312b" stroke-width="0.3" stroke-linecap="butt"/>
+<path d="M328 272 L413.8 201.8" fill="none" stroke="#26312b" stroke-width="0.8"/>
+<path d="M328 262 L413.8 191.8" fill="none" stroke="#3d6b45" stroke-width="0.5"/>
+<text x="328.00" y="284.00" font-size="2.5" fill="#5d6b62" text-anchor="start" font-weight="normal">15 подъёмов по 203 мм, 14 ступеней по 250 мм, марш 1,2 м, ограждение 1,2 м с поручнями</text>
+<text x="328.00" y="290.00" font-size="2.4" fill="#5d6b62" text-anchor="start" font-weight="normal">СП 1.13130.2020: п. 4.4.1 (ширина марша), п. 4.4.7 (НГ, у глухой стены)</text>
+</svg>

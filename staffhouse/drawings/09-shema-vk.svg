@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420mm" viewBox="0 0 594 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="594" height="420" fill="#ffffff"/>
+<rect x="404.0" y="394.0" width="188" height="24" fill="none" stroke="#26312b" stroke-width="0.4"/>
+<line x1="404.0" y1="406.0" x2="592.0" y2="406.0" stroke="#26312b" stroke-width="0.4"/>
+<line x1="474.0" y1="394.0" x2="474.0" y2="418.0" stroke="#26312b" stroke-width="0.4"/>
+<text x="408.0" y="402.0" font-size="3.4" fill="#26312b">Схема водоснабжения и канализации</text>
+<text x="408.0" y="412.0" font-size="3.0" fill="#5d6b62">Масштаб 1:100</text>
+<text x="478.0" y="402.0" font-size="3.4" fill="#26312b">ВК-01</text>
+<text x="478.0" y="412.0" font-size="3.0" fill="#5d6b62">Стафф-хаус «Рунская» · РД · 2026</text>
+<rect x="60.00" y="60.00" width="168.00" height="108.00" fill="#ffffff" stroke="#26312b" stroke-width="0.6"/>
+<rect x="260.00" y="192.00" width="28.00" height="14.00" fill="none" stroke="#8a9a8e" stroke-width="0.35" stroke-dasharray="4 3"/>
+<text x="274.00" y="184.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">водозабор — с усадьбы / из сети</text>
+<path d="M260.0 199.0 L76.0 199.0 L76.0 164.0" fill="none" stroke="#3d6b45" stroke-width="0.7"/>
+<rect x="64.00" y="152.00" width="20.00" height="11.00" fill="#eef3ec" stroke="#26312b" stroke-width="0.4"/>
+<text x="74.00" y="166.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">насосная станция</text>
+<rect x="64.00" y="137.00" width="20.00" height="11.00" fill="#eef3ec" stroke="#26312b" stroke-width="0.4"/>
+<text x="74.00" y="149.00" font-size="2.4" fill="#5d6b62" text-anchor="middle" font-weight="normal">бойлер 200 л</text>
+<path d="M84.0 142.0 L84.0 70.0" fill="none" stroke="#3d6b45" stroke-width="0.7"/>
+<text x="88.00" y="76.00" font-size="2.5" fill="#3d6b45" text-anchor="start" font-weight="normal">ХВС/ГВС: 1-й этаж</text>
+<path d="M220.0 70.0 L220.0 180.0 L275.0 180.0" fill="none" stroke="#a9803f" stroke-width="0.7"/>
+<circle cx="275.00" cy="164.00" r="12.00" fill="#f1ede1" stroke="#26312b" stroke-width="0.35"/>
+<text x="275.00" y="154.00" font-size="2.5" fill="#5d6b62" text-anchor="middle" font-weight="normal">септик 2 камеры</text>
+<text x="60.00" y="176.00" font-size="2.7" fill="#5d6b62" text-anchor="start" font-weight="normal">Канализация Ø110: санузлы, постирочная, кухня → септик; вент стояки на кровлю</text>
+</svg>
