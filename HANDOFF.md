@@ -1,3 +1,7 @@
+[← 08. Протокол решений](staffhouse/08-protokol-resheniy.md) · [На главную](README.md)
+
+---
+
 # ХЕНДОФ — стафф-хаус «Рунская», пакет РД
 
 **Передано:** 29.12.2026 (агент Mavis, сессия обрезана по лимиту).
@@ -437,3 +441,7 @@ cd /Users/best/Projects/fermaruna && python3 scripts/staffhouse_drawings.py   # 
 - `08-protokol-resheniy.md` / `00-obshchie-dannye.md` / `README.md` — синхронизировать запись о решении владельца 29.12.2026 (открытая лестница на обоих этажах) и о новом риске рассредоточенности.
 - `07-grafik-rabot.md` — не трогался (не требовался для пересчёта).
 - Коммитов нет; `main` не тронут.
+
+---
+[← 08. Протокол решений](staffhouse/08-protokol-resheniy.md) · [На главную](README.md)
+
